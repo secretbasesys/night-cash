@@ -81,7 +81,7 @@ work/night-cash/
              page.html style.css fonts/(Black Han Sans·Noto Sans KR 서브셋)
   tools/     gen_art.py prep_assets.py ref_eval.py xcheck.py sim_test.py qa.py live_smoke.py thumb.py
   assets/    WebP 21종(394KB) · assets_raw/ 원본 PNG
-  shots/v110 해상도별 QA 스크린샷 22장×5해상도 · thumb_960x540.webp
+  shots/v110 해상도별 QA 스크린샷 23장×5해상도 · thumb_960x540.webp
   build.py   단일 HTML 빌더(CSS·JS·이미지·폰트 인라인) → /workspace/downloads/night-cash.html
   index.html 빌드 결과 · repo/ 배포 저장소(README.md·RESEARCH.md·index.html)
 ```
